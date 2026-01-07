@@ -1,0 +1,42 @@
+body{
+    background: #302f2f;
+    color:white;
+}
+h1{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.para{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+
+}
+.resultParas{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+#guess{
+    font-size:40px;
+}
+
+#newGame{
+    background-color : black;
+    color:white;
+    height:2x;
+    font-size: 20px;
+    border-radius:10px;
+    margin:10px 10px 10px 10px;
+    padding:10px 10px 10px 10px;
+    cursor: pointer;
+}
